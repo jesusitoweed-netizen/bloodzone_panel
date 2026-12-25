@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <!-- BLOODZONE - TEST ONLY: Discord NewsWindow experiment. Keep the live windows.xml unchanged. -->
+    <remove xpath="/windows/window[@name='ingameMenu']/grid[@name='buttons']/simplebutton[@name='btnBloodzoneDiscord']" />
+    <append xpath="/windows/window[@name='ingameMenu']/grid[@name='buttons']">
+        <rect name="btnBloodzoneDiscord" depth="3" width="250" height="46"
+              controller="NewsWindow"
+              sources="https://raw.githubusercontent.com/jesusitoweed-netizen/bloodzone_panel/refs/heads/main/Discord_TEST.xml">
+            <button name="btnLink" hoverscale="1" />
+            <label name="btntext" text="Discord" />
+        </rect>
+    </append>
+</configs>
