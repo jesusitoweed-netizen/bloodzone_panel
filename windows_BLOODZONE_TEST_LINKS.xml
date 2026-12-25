@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <!-- BLOODZONE TEST: replaces only the two existing ESC buttons with NewsWindow-backed equivalents. -->
+    <remove xpath="/windows/window[@name='ingameMenu']/grid[@name='buttons']/simplebutton[@name='btnBloodzoneDiscord']" />
+    <remove xpath="/windows/window[@name='ingameMenu']/grid[@name='buttons']/simplebutton[@name='btnBloodzoneVote']" />
+    <append xpath="/windows/window[@name='ingameMenu']/grid[@name='buttons']">
+        <rect name="btnBloodzoneDiscord" depth="3" width="250" height="46"
+              controller="NewsWindow"
+              sources="https://raw.githubusercontent.com/jesusitoweed-netizen/bloodzone_panel/refs/heads/main/Discord_TEST.xml">
+            <button name="btnLink" hoverscale="1" type="sliced"
+                    defaultcolor="70,70,70,255" hovercolor="110,110,110,255" />
+            <label name="btntext" depth="4" pos="0,-6" width="250" height="46"
+                   font_size="34" color="255,255,255" justify="center" text="Discord" />
+        </rect>
+        <rect name="btnBloodzoneVote" depth="3" width="250" height="46"
+              controller="NewsWindow"
+              sources="https://raw.githubusercontent.com/jesusitoweed-netizen/bloodzone_panel/refs/heads/main/Votar_TEST.xml">
+            <button name="btnLink" hoverscale="1" type="sliced"
+                    defaultcolor="70,70,70,255" hovercolor="110,110,110,255" />
+            <label name="btntext" depth="4" pos="0,-6" width="250" height="46"
+                   font_size="34" color="255,255,255" justify="center" text="Vota po BloodZone" />
+        </rect>
+    </append>
+</configs>
